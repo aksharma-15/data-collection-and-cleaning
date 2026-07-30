@@ -32,7 +32,7 @@ APIs act as the interface between clients and our server-side code. We utilize F
 * **Health Check Endpoint:** We implemented a `/ping` route that accepts GET requests to confirm the server is responsive.
 * **Inference Endpoint:** We implemented a `/predict` route that accepts POST requests containing a JSON payload.
 * The prediction endpoint parses categorical and numerical features (e.g., Gender, Married, Credit_History, ApplicantIncome, LoanAmount) to serve real-time loan approval statuses.
-* The model is loaded into memory using the `pickle` library from our artifact registry.
+* The model is loaded into memory using the `pickle` library from my artefacts registry.
 
 ---
 
@@ -60,7 +60,7 @@ Outliers are extreme values that can significantly distort model weights, yet th
 
 ## 🚀 3. End-to-End Pipeline Philosophy
 
-Our architectural flow follows a strict hierarchy: **Data Collection → Data Cleaning → Feature Engineering → Model Training**.
+The architectural flow follows a strict hierarchy: **Data Collection → Data Cleaning → Feature Engineering → Model Training**.
 
 **Final Takeaways for the ML Engineering Team:**
 * Context drives all data cleaning decisions.
